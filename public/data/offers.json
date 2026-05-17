@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "serviceName": "المزايا والعروض",
+    "organizationName": "أمانة منطقة عسير",
+    "version": "1.0.0",
+    "lastUpdated": "2026-05-14"
+  },
+
+  "heroBanners": [
+        {
+            "id": "asir-jacaranda",
+            "title": "اكتشف مزايا وعروض حصرية لك",
+            "subtitle": "عروض خاصة لمنسوبي أمانة منطقة عسير والبلديات التابعة لها",
+            "imageUrl": "/media/hero/asir-jacaranda.jpeg"
+        },
+        {
+            "id": "GlitterMen",
+            "title": "عروض ومزايا محدثة باستمرار",
+            "subtitle": "تصفّح أحدث العروض المتاحة من الجهات المشاركة",
+            "imageUrl": "/media/hero/GlitterMen.jpg"
+        },
+        {
+            "id": "mountains",
+            "title": "استفد من مزايا شركاء الأمانة",
+            "subtitle": "خصومات وخدمات متنوعة في الصحة والمطاعم والفنادق وغيرها",
+            "imageUrl": "/media/hero/mountains.jpg"
+        }
+    ],
+  "categories": [
+    { "id": "all", "name": "الكل", "order": 1 },
+    { "id": "health", "name": "الصحة", "order": 2 },
+    { "id": "restaurants", "name": "المطاعم", "order": 3 },
+    { "id": "hotels", "name": "الفنادق", "order": 4 },
+    { "id": "banks", "name": "البنوك", "order": 5 },
+    { "id": "sports", "name": "الرياضة", "order": 6 },
+    { "id": "services", "name": "الخدمات", "order": 7 },
+    { "id": "beauty", "name": "التجميل", "order": 8 },
+    { "id": "labs", "name": "المختبرات", "order": 9 }
+  ],
+  "offers": [
+    {
+      "id": "saudi-german-hospital",
+      "title": "المستشفى السعودي الألماني",
+      "partnerName": "المستشفى السعودي الألماني",
+      "categoryId": "health",
+      "categoryName": "الصحة",
+      "discountText": "خصم حتى 25%",
+      "shortDescription": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 25%.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 25% وتقديم خدمات مجانية كما هو موضح بالمرفق.",
+      "usageInstructions": "للاستفادة من العرض، يرجى إبراز بطاقة الموظف أو ما يثبت الانتماء لمنسوبي أمانة منطقة عسير.",
+      "validFrom": "2026-02-16",
+      "validTo": "2026-12-31",
+      "isFeatured": true,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/saudi-german-hospital.png",
+      "imageUrl": "/media/offers/images/saudi-german-hospital.png",
+      "attachments": [
+        {
+          "id": "saudi-german-hospital-pdf",
+          "fileName": "تفاصيل العرض - المستشفى السعودي الألماني.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "2.4 MB",
+          "url": "/media/offers/documents/saudi-german-hospital.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dar-albadea",
+      "title": "مركز دار البديع",
+      "partnerName": "مركز دار البديع",
+      "categoryId": "beauty",
+      "categoryName": "التجميل",
+      "discountText": "خصم حتى 20%",
+      "shortDescription": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها على خدمات التجميل.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 20% على الخدمات المحددة حسب المرفق.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف أو ما يثبت الانتماء لمنسوبي أمانة منطقة عسير عند الاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": true,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/dar-albadea.png",
+      "imageUrl": "/media/offers/images/dar-albadea.jpg",
+      "attachments": [
+        {
+          "id": "dar-albadea-pdf",
+          "fileName": "خطاب شراكة مجتمعية لأمانة منطقة عسير.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "1.8 MB",
+          "url": "/media/offers/documents/dar-albadea.pdf"
+        }
+      ]
+    },
+    {
+      "id": "veya-studio",
+      "title": "فيا ستديو",
+      "partnerName": "فيا ستديو",
+      "categoryId": "services",
+      "categoryName": "الخدمات",
+      "discountText": "خصم حتى 25%",
+      "shortDescription": "خصم خاص على خدمات الاستديو والتصوير المختارة.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها على الخدمات والمنتجات المحددة لدى فيا ستديو.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف عند طلب الخدمة للاستفادة من العرض.",
+      "validFrom": "2026-01-15",
+      "validTo": "2026-07-15",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/veya-studio.png",
+      "imageUrl": "/media/offers/images/veya-studio.jpg",
+      "attachments": [
+        {
+          "id": "veya-studio-image",
+          "fileName": "عرض فيا ستديو.jpg",
+          "type": "image",
+          "mimeType": "image/jpeg",
+          "size": "900 KB",
+          "url": "/media/offers/images/veya-studio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "riyad-bank",
+      "title": "بنك الرياض",
+      "partnerName": "بنك الرياض",
+      "categoryId": "banks",
+      "categoryName": "البنوك",
+      "discountText": "خصم حتى 20%",
+      "shortDescription": "عروض تمويل وبطاقات ائتمانية خاصة بموظفي الأمانة.",
+      "description": "عرض مقدم من بنك الرياض لمنسوبي أمانة منطقة عسير والبلديات التابعة لها على التمويل والبطاقات الائتمانية كما هو موضح في المرفق.",
+      "usageInstructions": "يرجى الاطلاع على المرفق لمعرفة تفاصيل المنتجات البنكية وآلية الاستفادة.",
+      "validFrom": "2026-02-08",
+      "validTo": "2026-02-28",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/riyad-bank.png",
+      "imageUrl": "/media/offers/images/riyad-bank.jpg",
+      "attachments": [
+        {
+          "id": "riyad-bank-pdf",
+          "fileName": "عرض بنك الرياض.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "2.1 MB",
+          "url": "/media/offers/images/riyad-bank.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "better-bakery",
+      "title": "بتر بيكري",
+      "partnerName": "بتر بيكري",
+      "categoryId": "restaurants",
+      "categoryName": "المطاعم",
+      "discountText": "خصم 15%",
+      "shortDescription": "خصم على جميع المنتجات والمخبوزات الطازجة اليومية.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 15% على منتجات بتر بيكري.",
+      "usageInstructions": "للاستفادة من العرض، يرجى إبراز بطاقة الموظف عند نقطة البيع.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/better-bakery.png",
+      "imageUrl": "/media/offers/images/better-bakery.jpg",
+      "attachments": [
+        {
+          "id": "better-bakery-pdf",
+          "fileName": "عرض بتر بيكري.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "1.2 MB",
+          "url": "/media/offers/documents/better-bakery.pdf"
+        }
+      ]
+    },
+    {
+      "id": "reflection-point",
+      "title": "نقطة انعكاس",
+      "partnerName": "نقطة انعكاس",
+      "categoryId": "services",
+      "categoryName": "الخدمات",
+      "discountText": "خصم حتى 20%",
+      "shortDescription": "خصم خاص على جميع الخدمات والمنتجات المقدمة.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 20% على الخدمات المحددة.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف للاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/reflection-point.png",
+      "imageUrl": "/media/offers/images/reflection-point.jpg",
+      "attachments": [
+        {
+          "id": "reflection-point-image",
+          "fileName": "عرض نقطة انعكاس.jpg",
+          "type": "image",
+          "mimeType": "image/jpeg",
+          "size": "1 MB",
+          "url": "/media/offers/images/reflection-point.jpg"
+        }
+      ]
+    },
+    {
+      "id": "alhay-city",
+      "title": "الهاي سيتي",
+      "partnerName": "الهاي سيتي",
+      "categoryId": "hotels",
+      "categoryName": "الفنادق",
+      "discountText": "خصم 10%",
+      "shortDescription": "خصم مقدم على خدمات المدينة العالية والفروع المحددة.",
+      "description": "خصم خاص مقدم من شركة المدينة العالية لمنسوبي أمانة منطقة عسير والبلديات التابعة لها بنسبة 10% على فلل المدينة العالية VIP وبيت لاونج وفرع ترحاب الحريضة والشاطئ النسائي بفرع ترحاب الحريضة.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف أو ما يثبت الانتماء لمنسوبي أمانة منطقة عسير.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": true,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/alhay-city.png",
+      "imageUrl": "/media/offers/images/alhay-city.jpg",
+      "attachments": [
+        {
+          "id": "alhay-city-pdf",
+          "fileName": "عرض الهاي سيتي.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "2 MB",
+          "url": "/media/offers/documents/alhay-city.pdf"
+        }
+      ]
+    },
+    {
+      "id": "work-corner",
+      "title": "ركن الأعمال",
+      "partnerName": "ركن الأعمال",
+      "categoryId": "services",
+      "categoryName": "الخدمات",
+      "discountText": "خصم حتى 20%",
+      "shortDescription": "خصم خاص لمنسوبي الأمانة على الخدمات المقدمة.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 20%.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف عند طلب الخدمة.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/work-corner.png",
+      "imageUrl": "/media/offers/images/work-corner.jpg",
+      "attachments": [
+        {
+          "id": "work-corner-image",
+          "fileName": "عرض ركن الأعمال.jpg",
+          "type": "image",
+          "mimeType": "image/jpeg",
+          "size": "800 KB",
+          "url": "/media/offers/images/work-corner.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sama-park",
+      "title": "سما بارك",
+      "partnerName": "سما بارك",
+      "categoryId": "services",
+      "categoryName": "الخدمات",
+      "discountText": "خصم حتى 20%",
+      "shortDescription": "خصم خاص لمنسوبي الأمانة والبلديات التابعة لها.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 20%.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف للاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/sama-park.png",
+      "imageUrl": "/media/offers/images/sama-park.jpg",
+      "attachments": [
+        {
+          "id": "sama-park-pdf",
+          "fileName": "خطاب الأمانة.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "1.5 MB",
+          "url": "/media/offers/documents/sama-park.pdf"
+        }
+      ]
+    },
+    
+    {
+      "id": "prince",
+      "title": "برنس",
+      "partnerName": "برنس",
+      "categoryId": "services",
+      "categoryName": "الخدمات",
+      "discountText": "خصم حتى 20%",
+      "shortDescription": "خصم خاص لمنسوبي أمانة منطقة عسير على الخدمات المحددة.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 20%.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف عند الاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/prince.png",
+      "imageUrl": "/media/offers/images/prince.jpg",
+      "attachments": [
+        {
+          "id": "prince-pdf",
+          "fileName": "برنس - أمانة عسير.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "1.7 MB",
+          "url": "/media/offers/documents/prince.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ascott",
+      "title": "أسكوت للإقامة الفندقية",
+      "partnerName": "أسكوت للإقامة الفندقية",
+      "categoryId": "hotels",
+      "categoryName": "الفنادق",
+      "discountText": "خصم حتى 25%",
+      "shortDescription": "خصم خاص على الإقامة والخدمات الفندقية.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 25% على الإقامة والخدمات الفندقية المحددة.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف أو ما يثبت الانتماء لمنسوبي أمانة منطقة عسير.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/ascott.png",
+      "imageUrl": "/media/offers/images/ascott.jpg",
+      "attachments": [
+        {
+          "id": "ascott-pdf",
+          "fileName": "RAA 2026 - Asir Municipality.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "2.3 MB",
+          "url": "/media/offers/documents/ascott.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yourfit",
+      "title": "نادي يور فت",
+      "partnerName": "نادي يور فت",
+      "categoryId": "sports",
+      "categoryName": "الرياضة",
+      "discountText": "خصم حتى 30%",
+      "shortDescription": "خصم خاص على الاشتراكات والخدمات الرياضية.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 30% على الاشتراكات والخدمات الرياضية المحددة.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف للاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/yourfit.png",
+      "imageUrl": "/media/offers/images/yourfit.jpg",
+      "attachments": [
+        {
+          "id": "yourfit-image",
+          "fileName": "عرض نادي يور فت.jpg",
+          "type": "image",
+          "mimeType": "image/jpeg",
+          "size": "1 MB",
+          "url": "/media/offers/images/yourfit.jpg"
+        }
+      ]
+    },
+    {
+      "id": "g4-sports",
+      "title": "نادي G4 الرياضي",
+      "partnerName": "نادي G4 الرياضي",
+      "categoryId": "sports",
+      "categoryName": "الرياضة",
+      "discountText": "خصم 30%",
+      "shortDescription": "خصم كبير على الاشتراكات السنوية وجميع الخدمات الرياضية.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها على الاشتراكات السنوية والخدمات الرياضية.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف عند التسجيل للاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-08-31",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/g4-sports.png",
+      "imageUrl": "/media/offers/images/g4-sports.jpg",
+      "attachments": []
+    },
+    {
+      "id": "alpha-labs",
+      "title": "مختبرات ألفا الطبية",
+      "partnerName": "مختبرات ألفا الطبية",
+      "categoryId": "labs",
+      "categoryName": "المختبرات",
+      "discountText": "خصم 22%",
+      "shortDescription": "خصم مميز على جميع الفحوصات والتحاليل الطبية الشاملة.",
+      "description": "خصم مميز لمنسوبي أمانة منطقة عسير والبلديات التابعة لها على الفحوصات والتحاليل الطبية الشاملة.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف عند زيارة الفرع.",
+      "validFrom": "2026-01-01",
+      "validTo": "2027-05-31",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/alpha-labs.png",
+      "imageUrl": "/media/offers/images/alpha-labs.jpg",
+      "attachments": []
+    },
+    {
+      "id": "bayat",
+      "title": "بيات",
+      "partnerName": "بيات",
+      "categoryId": "hotels",
+      "categoryName": "الفنادق",
+      "discountText": "خصم حتى 25%",
+      "shortDescription": "خصم خاص على خدمات الإقامة والضيافة.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها على خدمات الإقامة والضيافة المحددة.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف للاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/bayat.png",
+      "imageUrl": "/media/offers/images/bayat.jpg",
+      "attachments": []
+    },
+    {
+      "id": "ideal-weight",
+      "title": "الوزن المثالي",
+      "partnerName": "الوزن المثالي",
+      "categoryId": "health",
+      "categoryName": "الصحة",
+      "discountText": "خصم حتى 50%",
+      "shortDescription": "خصم خاص على الخدمات والبرامج الصحية المحددة.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 50%.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف للاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/ideal-weight.png",
+      "imageUrl": "/media/offers/images/ideal-weight.jpg",
+      "attachments": [
+        {
+          "id": "ideal-weight-pdf",
+          "fileName": "أمانة عسير - الوزن المثالي.pdf",
+          "type": "pdf",
+          "mimeType": "application/pdf",
+          "size": "1.4 MB",
+          "url": "/media/offers/documents/ideal-weight.pdf"
+        }
+      ]
+    },
+    {
+      "id": "biity-therapy",
+      "title": "مركز أبيتي للعلاج الطبيعي",
+      "partnerName": "مركز أبيتي للعلاج الطبيعي",
+      "categoryId": "health",
+      "categoryName": "الصحة",
+      "discountText": "خصم حتى 30%",
+      "shortDescription": "خصم خاص على خدمات العلاج الطبيعي المحددة.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها يصل حتى 30% على خدمات العلاج الطبيعي.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف عند الاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/biity-therapy.png",
+      "imageUrl": "/media/offers/images/biity-therapy.jpg",
+      "attachments": [
+        {
+          "id": "biity-therapy-image",
+          "fileName": "عرض مركز أبيتي للعلاج الطبيعي.jpg",
+          "type": "image",
+          "mimeType": "image/jpeg",
+          "size": "900 KB",
+          "url": "/media/offers/images/biity-therapy.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud-therapy",
+      "title": "مركز سحاب للعلاج الطبيعي",
+      "partnerName": "مركز سحاب للعلاج الطبيعي",
+      "categoryId": "health",
+      "categoryName": "الصحة",
+      "discountText": "خصم 28%",
+      "shortDescription": "خصم خاص على خدمات العلاج الطبيعي المحددة.",
+      "description": "خصم خاص لمنسوبي أمانة منطقة عسير والبلديات التابعة لها على خدمات العلاج الطبيعي.",
+      "usageInstructions": "يرجى إبراز بطاقة الموظف للاستفادة من العرض.",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-30",
+      "isFeatured": false,
+      "isActive": true,
+      "logoUrl": "/media/partners/logos/cloud-therapy.png",
+      "imageUrl": "/media/offers/images/cloud-therapy.jpg",
+      "attachments": []
+    }
+  ]
+}
